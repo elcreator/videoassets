@@ -17,6 +17,12 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 | [aPhalcon](https://github.com/elcreator/aPhalcon) | 15 | [aPhalcon/](aPhalcon/README.md) |
 | [aSocialAuth](https://github.com/elcreator/aSocialAuth) | 16 | [aSocial/](aSocial/README.md) |
 
+## Evolution CMS with eMCP
+
+| Subject | Clips | Gallery |
+|---|---|---|
+| [evo-mcp](https://github.com/evolution-cms/evo-mcp) — Evolution CMS 3.5.12 with eMCP, driven from the MCP Inspector | 20 | [evo-mcp/](evo-mcp/README.md) |
+
 Embed in a README:
 
 ```markdown
