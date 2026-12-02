@@ -1,2 +1,24 @@
 # videoassets
 Video assets for my other repos to reduce their footprint
+
+## Evolution CMS plugins
+
+Demo clips recorded in a real Evolution CMS 3.5.12 (Docker) with Playwright. Every clip comes as an
+H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each folder has a
+`README.md` gallery, a `COVERAGE.md` mapping every documented feature to a clip, and `screenshots/`.
+
+| Plugin | Clips | Gallery |
+|---|---|---|
+| [aDataForSeo](https://github.com/elcreator/aDataForSeo) | 26 | [aDataForSeo/](aDataForSeo/README.md) |
+| [aEvoAST](https://github.com/elcreator/aEvoAST) | 18 | [aEvoAST/](aEvoAST/README.md) |
+| [aIMage](https://github.com/elcreator/aIMage) | 24 | [aIMage/](aIMage/README.md) |
+| [aLatteX](https://github.com/elcreator/aLatteX) | 28 | [aLatteX/](aLatteX/README.md) |
+| [aMount](https://github.com/elcreator/aMount) | 22 | [aMount/](aMount/README.md) |
+| [aPhalcon](https://github.com/elcreator/aPhalcon) | 15 | [aPhalcon/](aPhalcon/README.md) |
+| [aSocialAuth](https://github.com/elcreator/aSocialAuth) | 16 | [aSocial/](aSocial/README.md) |
+
+Embed in a README:
+
+```markdown
+[![Caption](https://raw.githubusercontent.com/elcreator/videoassets/main/<Plugin>/<clip>.webp)](https://github.com/elcreator/videoassets/blob/main/<Plugin>/<clip>.mp4)
+```
