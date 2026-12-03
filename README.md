@@ -23,6 +23,12 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 |---|---|---|
 | [evo-mcp](https://github.com/evolution-cms/evo-mcp) — Evolution CMS 3.5.12 with eMCP, driven from the MCP Inspector | 20 | [evo-mcp/](evo-mcp/README.md) |
 
+## Evolution CMS demos
+
+| Subject | Clips | Gallery |
+|---|---|---|
+| [invo-evolution](https://github.com/elcreator/invo-evolution): Evolution CMS 3.6 + aPhalcon, with the Phalcon INVO app inside, served by nginx with the CMS outside the web root | 13 | [invo-evolution/](invo-evolution/README.md) |
+
 Embed in a README:
 
 ```markdown
