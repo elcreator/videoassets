@@ -26,5 +26,5 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 Embed in a README:
 
 ```markdown
-[![Caption](https://raw.githubusercontent.com/elcreator/videoassets/main/<Plugin>/<clip>.webp)](https://github.com/elcreator/videoassets/blob/main/<Plugin>/<clip>.mp4)
+[![Caption](https://raw.githubusercontent.com/elcreator/videoassets/main/<Plugin>/<clip>.webp)](https://raw.githubusercontent.com/elcreator/videoassets/main/<Plugin>/<clip>.mp4)
 ```
