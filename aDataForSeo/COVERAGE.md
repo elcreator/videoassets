@@ -56,16 +56,17 @@ In 3.5 the menu item reads **Modules → aDataForSeo**; the page title is "Searc
 | **With sSeo:** 404 → 301 written into sSeo's `s_redirects`, served by sSeo | `28-sseo-404-redirect-written` (proved by a live request; sSeo's Redirects admin page fails on SQLite, see Observations) |
 | **With sSeo:** the "Search" block under sSeo's fields (`sSeoFieldsRender`), "Use this" fills the field, the document's Save stores it, SeoFieldsJournal books it in the history and closes the finding | `29-sseo-use-this-on-document` |
 | Without sSeo the document "Search" block is a tab of its own; with sSeo it moves into sSeo's tab | `17` vs `29` |
+| Real DataForSEO account: connect a login (masked display, blurred), price preview "price unknown", approval, background job, real `site:` coverage for evo.im, step details with real cost, ledger row | `22-own-dataforseo-account-real-run` |
+| ai.artur.work gateway: paste a key, free check with balance (blurred), "How this site pays", own-account-only kinds (keyword demand, tracking, competitors, API explorer), index coverage with a euro quote, booked charge | `23-ai-artur-work-balance-real-run` |
+| "Suggest with AI" in a fix dialog (sSeo build): `/writer/quote` price first, three variants with their facts, "Use this", Apply into sSeo, change history with Undo, ledger | `24-suggest-with-ai` |
+| DataForSEO free sandbox: wizard choice with a real login, sandbox check, index coverage with approval at $0.00 | `30-dataforseo-sandbox` |
 | Evolution 3.6 evo-ui shell: the module follows the theme modes (dark, lightness, light, darkness) | `25-evo-3-6-light-dark-theme` |
 
 ## Not recorded, and why
 
 | Usage | Reason |
 |---|---|
-| Real DataForSEO account: connect a login (masked display), real index coverage / audit / demand / tracking / competitors, real API explorer calls, balance, ledger reconciliation with `money.balance`, refunds booked as negative rows | Paid. The user approved up to 0.50 and supplied credentials, but the session's permission guard blocked the paid recording run. A script for it exists (clips 22-23 in the recording kit, about $0.015 in total). Nothing was spent; the ledger has only demo rows. |
-| ai.artur.work gateway: Connect (PKCE), pasting a key, gateway billing for coverage/audit/difficulty with euro quotes | Same reason (clip 24 in the kit, free calls only). Recorded only up to the Connect button / key field (`21`) and the billing choice. |
-| "Suggest with AI" (title/description variants, `/writer/quote`, `/writer/meta`) | Needs an ai.artur.work key (paid run blocked, as above). The button appears only with sSeo installed and the writer set to ai.artur.work, under sSeo's fields (`29` shows where it would be) and in the fix dialog. The setting itself is shown in `18`. |
-| DataForSEO free sandbox (`adfs:demo --sandbox --run`) | Free, but it needs the user's DataForSEO login. The login arrived late, together with the paid approval, and every run with the real credentials was held back along with the paid clips (see above). The Sandbox choice itself is shown in `21`. |
+| Real-account checks other than index coverage (audit, keyword demand, tracking, competitors, real API explorer calls), refunds as negative rows, ai.artur.work Connect (PKCE sign-in) | Kept within the 0.50 budget: these use the same approval, job and ledger paths shown in `22`/`23` with demo data in `03`-`13`. Connect needs an interactive ai.artur.work sign-in; pasting a key is shown in `23`. |
 | sSeo Apply for robots and canonical, undoing a redirect, sitemap regeneration via sSeo, sLang language tabs under sSeo's fields | Not separately recorded. The title Apply/undo (`26`, `27`) and redirect Apply (`28`) use the same paths, and there is no sLang (one "base" language tab). |
 | sTask queue driver (`queue.driver = stask`, `JobWorker`) | sTask is not installed; the build runs the CMS task queue. |
 | MCP tools (`adataforseo.coverage`, `.audit`, `.matrix`, `.serp`, `.rankings`, `.estimate`, `.apply_fix`, `.create_draft`, `.start_job`, `.undo_change`) and the agent skill | eMCP is not installed; these are agent tools with no manager UI. |

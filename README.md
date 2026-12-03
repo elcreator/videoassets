@@ -9,7 +9,7 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 
 | Plugin | Clips | Gallery |
 |---|---|---|
-| [aDataForSeo](https://github.com/elcreator/aDataForSeo) | 26 | [aDataForSeo/](aDataForSeo/README.md) |
+| [aDataForSeo](https://github.com/elcreator/aDataForSeo) | 30 | [aDataForSeo/](aDataForSeo/README.md) |
 | [aEvoAST](https://github.com/elcreator/aEvoAST) | 18 | [aEvoAST/](aEvoAST/README.md) |
 | [aIMage](https://github.com/elcreator/aIMage) | 24 | [aIMage/](aIMage/README.md) |
 | [aLatteX](https://github.com/elcreator/aLatteX) | 28 | [aLatteX/](aLatteX/README.md) |

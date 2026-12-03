@@ -1,7 +1,7 @@
 # aDataForSeo: demo videos
 
-Recorded in Evolution CMS 3.5 (Docker, sqlite, PHP 8.4) with the plugin's offline **demo data**: no DataForSEO
-account, nothing charged. The demo project was seeded with `php core/artisan adfs:demo --documents --run`.
+Recorded in Evolution CMS 3.5 (Docker, sqlite, PHP 8.4), mostly with the plugin's offline **demo data**: no
+DataForSEO account, nothing charged (clips 22-24 use real accounts, see below). The demo project was seeded with `php core/artisan adfs:demo --documents --run`.
 Each animation links to its MP4.
 
 - **Clips 1-21: without sSeo.** Fixes that write through sSeo show their instructions instead of an Apply button,
@@ -9,6 +9,8 @@ Each animation links to its MP4.
 - **Clips 26-29: with [sSeo](https://github.com/Seiger/sSeo) installed** (a version with the `sSeoFieldsRender` event).
   Fixes apply with one click and can be undone, 404s become redirects, and the "Search" block sits under sSeo's fields.
 - **Clip 25: Evolution 3.6**, the new manager shell and its theme modes.
+- **Clips 22-24 and 30: real accounts and the sandbox**, run against [evo.im](https://evo.im). Logins, keys and
+  balances are blurred. Waiting for DataForSEO's queue is cut out, and a caption says how long it took.
 
 ### 1. The first-run wizard on demo data
 Data source, then where the customers are, then a budget. "Check my site" runs index coverage and a technical audit in the background.
@@ -115,6 +117,32 @@ Pay with your own DataForSEO account or an ai.artur.work balance. The data sourc
 
 [![Account](21-account-keys-and-billing.webp)](21-account-keys-and-billing.mp4)
 
+## Real accounts and the sandbox
+
+### 22. Your own DataForSEO account, on a real site
+A real `site:` search for evo.im: connect the API login, price preview, approval, the job in the background,
+the findings, and the ledger row with what DataForSEO really charged ($0.003).
+
+[![Own DataForSEO account](22-own-dataforseo-account-real-run.webp)](22-own-dataforseo-account-real-run.mp4)
+
+### 23. No DataForSEO account: pay from an ai.artur.work balance
+Paste an ai.artur.work key, switch "How this site pays", see which checks need your own DataForSEO account,
+then index coverage with a euro quote and the charge booked in the ledger.
+
+[![ai.artur.work balance](23-ai-artur-work-balance-real-run.webp)](23-ai-artur-work-balance-real-run.mp4)
+
+### 24. Suggest with AI (with sSeo)
+In a title fix: the price on the first click, three variants and the facts they use, "Use this", Apply into
+sSeo, the change with Undo, and the charge in the ledger.
+
+[![Suggest with AI](24-suggest-with-ai.webp)](24-suggest-with-ai.mp4)
+
+### 30. DataForSEO's free sandbox
+The wizard's sandbox choice with a real API login, checked against sandbox.dataforseo.com, then index
+coverage with the same price preview and approval as a paid run, at no cost.
+
+[![DataForSEO sandbox](30-dataforseo-sandbox.webp)](30-dataforseo-sandbox.mp4)
+
 ## With Evolution 3.6
 
 ### 25. The module in the 3.6 manager shell
@@ -159,3 +187,6 @@ The "Search" block sits under sSeo's Meta Title and Description. "Use this" fill
 ![Document Search tab (without sSeo)](screenshots/09-document-search-tab.png)
 ![Title applied, shown in sSeo's tab](screenshots/10-sseo-title-applied.png)
 ![Search block and "Use this" under sSeo's fields](screenshots/11-sseo-search-block-use-this.png)
+![Real index coverage for evo.im (own DataForSEO account)](screenshots/12-own-account-real-coverage.png)
+![Euro quote from ai.artur.work](screenshots/13-gateway-euro-quote.png)
+![Suggest with AI: three title variants](screenshots/14-ai-suggest-variants.png)
