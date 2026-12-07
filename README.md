@@ -28,6 +28,7 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 | Subject | Clips | Gallery |
 |---|---|---|
 | [invo-evolution](https://github.com/elcreator/invo-evolution): Evolution CMS 3.6 + aPhalcon, with the Phalcon INVO app inside, served by nginx with the CMS outside the web root | 13 | [invo-evolution/](invo-evolution/README.md) |
+| [evo-shop-demo](https://github.com/elcreator/evo-shop-demo): an Evolution CMS 3.5 shop with sCommerce, aFina payments (card and SEPA on a local Stripe mock), aDolibarr export to Dolibarr, aVoucher gift cards and promo codes, and eMCP agents in the MCP Inspector | 56 | [evo-shop-demo/](evo-shop-demo/README.md) |
 
 Embed in a README:
 
