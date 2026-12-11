@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1772" height="925" viewBox="0 0 1772 925" role="img" aria-labelledby="title description">
+<title id="title">aFina architecture</title>
+<desc id="description">Full architecture from the aFina README: Evolution CMS, payment providers, kernel, shop add-ons and invoicing integrations. An arrow from A to B means A sends B requests or data at runtime.</desc>
+<defs><marker id="arrow" markerWidth="13" markerHeight="12" refX="12.5" refY="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 13 6 0 12Z" fill="#425A73"/></marker></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1772" height="925" fill="#FFFFFF"/>
+<g id="kernel"><rect x="302" y="8" width="1166" height="902" rx="8" fill="#EEF6F5" stroke="#AEC6C4" stroke-width="2"/><text x="325" y="40" font-size="27" font-weight="700" fill="#075D53">aFina kernel</text></g>
+<g transform="translate(0,-48)">
+<g id="providers"><rect x="10" y="56" width="254" height="380" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="23" y="85" font-size="21" font-weight="700" fill="#17283B">Payment providers</text></g>
+<g id="site"><rect x="10" y="448" width="254" height="408" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="23" y="477" font-size="21" font-weight="700" fill="#17283B">Evolution CMS site</text></g>
+<g id="addons"><rect x="1506" y="78" width="256" height="322" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="1519" y="107" font-size="21" font-weight="700" fill="#17283B">Shop add-ons</text></g>
+<g id="books"><rect x="1506" y="422" width="256" height="508" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="1519" y="451" font-size="18" font-weight="700" fill="#17283B">Invoicing and accounting</text></g>
+<g id="intake"><rect x="325" y="209" width="338" height="373" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="338" y="238" font-size="21" font-weight="700" fill="#17283B">Intake</text></g>
+<g id="surfaces"><rect x="325" y="601" width="338" height="267" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="338" y="630" font-size="21" font-weight="700" fill="#17283B">Surfaces</text></g>
+<g id="finance"><rect x="713" y="74" width="314" height="297" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="726" y="103" font-size="21" font-weight="700" fill="#17283B">Finance layer</text></g>
+<g id="state"><rect x="713" y="601" width="314" height="267" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="726" y="630" font-size="21" font-weight="700" fill="#17283B">State</text></g>
+<g id="core"><rect x="1064" y="312" width="372" height="278" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="1077" y="341" font-size="21" font-weight="700" fill="#17283B">Durable core</text></g>
+<g id="governance"><rect x="1064" y="635" width="372" height="277" rx="8" fill="#F5F8FC" stroke="#A6B8C9" stroke-width="1.5"/><text x="1077" y="664" font-size="21" font-weight="700" fill="#17283B">Governance</text></g>
+<path d="M 251 731 L 340 731" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-manager-admin" d="M 251 731 L 340 731" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 251 811 L 340 811" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-agents-mcp" d="M 251 811 L 340 811" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 251 660 L 340 660" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-cron-console" d="M 251 660 L 340 660" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 251 534 L 340 534" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-shop-commerce" d="M 251 534 L 340 534" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 251 300 L 340 300" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-kofi-connectors" d="M 251 300 L 340 300" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 251 358 L 340 358" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-bmc-connectors" d="M 251 358 L 340 358" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 251 135 L 713 135" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-stripe-finance" d="M 251 135 L 713 135" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 251 195 L 713 195" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-paypal-finance" d="M 251 195 L 713 195" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 494 368 L 494 380" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-connectors-webhooks" d="M 494 368 L 494 380" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 494 428 L 494 440" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-webhooks-facts" d="M 494 428 L 494 440" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663 515 L 680 515 L 680 335 L 713 335" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-commerce-finance" d="M 663 515 L 680 515 L 680 335 L 713 335" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663 413 L 1064 413" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-intake-core" d="M 663 413 L 1064 413" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 770 371 L 770 601" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-finance-state" d="M 770 371 L 770 601" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1027 355 L 1064 355" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-finance-core" d="M 1027 355 L 1064 355" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663 560 L 697 560 L 697 650 L 713 650" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-intake-state" d="M 663 560 L 697 560 L 697 650 L 713 650" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663 735 L 713 735" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-surfaces-state" d="M 663 735 L 713 735" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 663 850 L 683 850 L 683 890 L 1051 890 L 1051 583 L 1064 583" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-surfaces-core" d="M 663 850 L 683 850 L 683 890 L 1051 890 L 1051 583 L 1064 583" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1053 760 L 1064 760" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-surfaces-governance" d="M 1053 760 L 1064 760" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1064 560 L 1040 560 L 1040 640 L 1027 640" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-core-state" d="M 1064 560 L 1040 560 L 1040 640 L 1027 640" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 1064 536 L 990 536" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-core-transport" d="M 1064 536 L 990 536" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 1248 635 L 1248 590" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-governance-core" d="M 1248 635 L 1248 590" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 1436 535 L 1506 535" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-core-books" d="M 1436 535 L 1506 535" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1506 880 L 1480 880 L 1480 940 L 990 940 L 990 868" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-books-state" d="M 1506 880 L 1480 880 L 1480 940 L 990 940 L 990 868" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 1436 350 L 1520 350" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-core-paywall" d="M 1436 350 L 1520 350" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1027 150 L 1520 150" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-finance-subscriptions" d="M 1027 150 L 1520 150" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M 1027 248 L 1520 248" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+<path id="edge-finance-voucher" d="M 1027 248 L 1520 248" fill="none" stroke="#425A73" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<g id="stripe"><rect x="23" y="96" width="228" height="84" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="117.0" font-size="19" font-weight="700" fill="#17283B">aFinaStripe</text>
+<text x="33" y="135.0" font-size="17" font-weight="400" fill="#17283B">card and SEPA Direct</text>
+<text x="33" y="153.0" font-size="17" font-weight="400" fill="#17283B">Debit payments, refunds,</text>
+<text x="33" y="171.0" font-size="17" font-weight="400" fill="#17283B">subscriptions</text>
+</g>
+<g id="paypal"><rect x="23" y="186" width="228" height="76" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="209.0" font-size="19" font-weight="700" fill="#17283B">aFinaPayPal</text>
+<text x="33" y="230.0" font-size="17" font-weight="400" fill="#17283B">PayPal Checkout orders,</text>
+<text x="33" y="251.0" font-size="17" font-weight="400" fill="#17283B">captures and refunds</text>
+</g>
+<g id="kofi"><rect x="23" y="268" width="228" height="76" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="291.0" font-size="19" font-weight="700" fill="#17283B">aFinaKoFi</text>
+<text x="33" y="312.0" font-size="17" font-weight="400" fill="#17283B">Ko-fi support,</text>
+<text x="33" y="333.0" font-size="17" font-weight="400" fill="#17283B">memberships, shop orders</text>
+</g>
+<g id="bmc"><rect x="23" y="350" width="228" height="76" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="373.0" font-size="19" font-weight="700" fill="#17283B">aFinaBuymeacoffee</text>
+<text x="33" y="394.0" font-size="17" font-weight="400" fill="#17283B">Buy Me a Coffee support</text>
+<text x="33" y="415.0" font-size="17" font-weight="400" fill="#17283B">and memberships</text>
+</g>
+<g id="shop"><rect x="23" y="500" width="228" height="78" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="524.0" font-size="19" font-weight="700" fill="#17283B">sCommerce shop</text>
+<text x="33" y="545.0" font-size="17" font-weight="400" fill="#17283B">orders, customers,</text>
+<text x="33" y="566.0" font-size="17" font-weight="400" fill="#17283B">SKUs (optional)</text>
+</g>
+<g id="cron"><rect x="23" y="600" width="228" height="70" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="630.5" font-size="19" font-weight="700" fill="#17283B">CMS scheduler</text>
+<text x="33" y="651.5" font-size="17" font-weight="400" fill="#17283B">and the afina:deliver worker</text>
+</g>
+<g id="manager"><rect x="23" y="680" width="228" height="76" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="703.0" font-size="19" font-weight="700" fill="#17283B">Manager module</text>
+<text x="33" y="724.0" font-size="17" font-weight="400" fill="#17283B">connections, deliveries,</text>
+<text x="33" y="745.0" font-size="17" font-weight="400" fill="#17283B">reviews</text>
+</g>
+<g id="agents"><rect x="23" y="768" width="228" height="76" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="33" y="791.0" font-size="19" font-weight="700" fill="#17283B">AI agents</text>
+<text x="33" y="812.0" font-size="17" font-weight="400" fill="#17283B">through eMCP tools</text>
+<text x="33" y="833.0" font-size="17" font-weight="400" fill="#17283B">(optional)</text>
+</g>
+<g id="subscriptions"><rect x="1520" y="118" width="228" height="80" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="143.0" font-size="19" font-weight="700" fill="#17283B">aFinaSubscriptions</text>
+<text x="1530" y="164.0" font-size="17" font-weight="400" fill="#17283B">memberships and</text>
+<text x="1530" y="185.0" font-size="17" font-weight="400" fill="#17283B">recurring plans</text>
+</g>
+<g id="voucher"><rect x="1520" y="213" width="228" height="80" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="248.5" font-size="19" font-weight="700" fill="#17283B">aVoucher</text>
+<text x="1530" y="269.5" font-size="17" font-weight="400" fill="#17283B">gift cards and promo codes</text>
+</g>
+<g id="paywall"><rect x="1520" y="308" width="228" height="80" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="333.0" font-size="19" font-weight="700" fill="#17283B">aPaywall</text>
+<text x="1530" y="354.0" font-size="17" font-weight="400" fill="#17283B">paid access to content</text>
+<text x="1530" y="375.0" font-size="17" font-weight="400" fill="#17283B">and digital products</text>
+</g>
+<g id="zoho"><rect x="1520" y="463" width="228" height="97" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="496.5" font-size="19" font-weight="700" fill="#17283B">aZoho</text>
+<text x="1530" y="517.5" font-size="17" font-weight="400" fill="#17283B">Zoho Books accounting</text>
+<text x="1530" y="538.5" font-size="17" font-weight="400" fill="#17283B">(early development)</text>
+</g>
+<g id="fakturoid"><rect x="1520" y="574" width="228" height="105" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="611.5" font-size="19" font-weight="700" fill="#17283B">aFinaFakturoid</text>
+<text x="1530" y="632.5" font-size="17" font-weight="400" fill="#17283B">Czech invoices, proformas,</text>
+<text x="1530" y="653.5" font-size="17" font-weight="400" fill="#17283B">tax documents in Fakturoid</text>
+</g>
+<g id="efaktura"><rect x="1520" y="693" width="228" height="97" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="726.5" font-size="19" font-weight="700" fill="#17283B">aFinaEfaktura</text>
+<text x="1530" y="747.5" font-size="17" font-weight="400" fill="#17283B">Slovak Peppol</text>
+<text x="1530" y="768.5" font-size="17" font-weight="400" fill="#17283B">e-invoices via efaktura.sk</text>
+</g>
+<g id="dolibarr"><rect x="1520" y="804" width="228" height="97" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1530" y="837.5" font-size="19" font-weight="700" fill="#17283B">aDolibarr</text>
+<text x="1530" y="858.5" font-size="17" font-weight="400" fill="#17283B">paid orders as Dolibarr</text>
+<text x="1530" y="879.5" font-size="17" font-weight="400" fill="#17283B">sales orders</text>
+</g>
+<g id="payments"><rect x="728" y="111" width="284" height="38" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="136.7" font-size="19" font-weight="400" fill="#17283B">Payments and captures</text>
+</g>
+<g id="refunds"><rect x="728" y="158" width="284" height="38" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="183.7" font-size="19" font-weight="400" fill="#17283B">Refunds</text>
+</g>
+<g id="subs"><rect x="728" y="205" width="284" height="38" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="230.7" font-size="19" font-weight="400" fill="#17283B">Subscriptions</text>
+</g>
+<g id="internal"><rect x="728" y="252" width="284" height="38" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="277.6" font-size="19" font-weight="400" fill="#17283B">Internal payments</text>
+</g>
+<g id="receipts"><rect x="728" y="299" width="284" height="60" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="325.1" font-size="19" font-weight="400" fill="#17283B">Provider webhooks:</text>
+<text x="738" y="346.1" font-size="19" font-weight="400" fill="#17283B">verified receipts</text>
+</g>
+<g id="connectors"><rect x="340" y="262" width="308" height="106" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="321.6" font-size="19" font-weight="400" fill="#17283B">Connectors</text>
+</g>
+<g id="webhooks"><rect x="340" y="380" width="308" height="48" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="410.6" font-size="19" font-weight="400" fill="#17283B">Webhooks: verified receipts</text>
+</g>
+<g id="facts"><rect x="340" y="440" width="308" height="48" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="470.6" font-size="19" font-weight="400" fill="#17283B">Facts: canonical, deduplicated</text>
+</g>
+<g id="commerce"><rect x="340" y="500" width="308" height="68" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="530.1" font-size="19" font-weight="400" fill="#17283B">Commerce and sCommerce</text>
+<text x="350" y="551.1" font-size="19" font-weight="400" fill="#17283B">adapter: order snapshots</text>
+</g>
+<g id="console"><rect x="340" y="641" width="308" height="50" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="672.6" font-size="19" font-weight="400" fill="#17283B">Console commands</text>
+</g>
+<g id="admin"><rect x="340" y="706" width="308" height="50" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="737.6" font-size="19" font-weight="400" fill="#17283B">Admin operations</text>
+</g>
+<g id="mcp"><rect x="340" y="786" width="308" height="50" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="350" y="817.6" font-size="19" font-weight="400" fill="#17283B">MCP tools</text>
+</g>
+<g id="connections"><rect x="728" y="637" width="284" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="665.1" font-size="19" font-weight="400" fill="#17283B">Connections: secrets, OAuth</text>
+</g>
+<g id="refs"><rect x="728" y="690" width="284" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="718.1" font-size="19" font-weight="400" fill="#17283B">References and mappings</text>
+</g>
+<g id="documents"><rect x="728" y="743" width="284" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="771.1" font-size="19" font-weight="400" fill="#17283B">Legal documents</text>
+</g>
+<g id="checkpoints"><rect x="728" y="796" width="284" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="738" y="824.1" font-size="19" font-weight="400" fill="#17283B">Checkpoints</text>
+</g>
+<g id="events"><rect x="1079" y="348" width="342" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="376.1" font-size="19" font-weight="400" fill="#17283B">Events and outbox</text>
+</g>
+<g id="delivery"><rect x="1079" y="401" width="342" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="429.1" font-size="19" font-weight="400" fill="#17283B">Delivery: consumers, leases, parking</text>
+</g>
+<g id="jobs"><rect x="1079" y="454" width="342" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="482.1" font-size="19" font-weight="400" fill="#17283B">Jobs: task queue</text>
+</g>
+<g id="operations"><rect x="1079" y="507" width="342" height="63" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="534.6" font-size="19" font-weight="400" fill="#17283B">Operations: idempotent</text>
+<text x="1089" y="555.6" font-size="19" font-weight="400" fill="#17283B">remote calls, recovery</text>
+</g>
+<g id="reviews"><rect x="1079" y="673" width="342" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="701.1" font-size="19" font-weight="400" fill="#17283B">Reviews and digest</text>
+</g>
+<g id="security"><rect x="1079" y="726" width="342" height="43" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="754.1" font-size="19" font-weight="400" fill="#17283B">Permissions and secret masking</text>
+</g>
+<g id="privacy"><rect x="1079" y="779" width="342" height="60" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="1089" y="805.1" font-size="19" font-weight="400" fill="#17283B">Minimisation, data subjects,</text>
+<text x="1089" y="826.1" font-size="19" font-weight="400" fill="#17283B">retention</text>
+</g>
+<g id="transport"><rect x="790" y="505" width="200" height="62" rx="8" fill="#FFFFFF" stroke="#A2B0BF" stroke-width="1.5"/>
+<text x="800" y="532.1" font-size="19" font-weight="700" fill="#17283B">Optional hosted</text>
+<text x="800" y="553.1" font-size="19" font-weight="700" fill="#17283B">transport</text>
+</g>
+<g id="legend"><text x="14" y="905" font-size="16" fill="#17283B">A → B: A sends B requests or data</text><text x="14" y="927" font-size="16" fill="#17283B">A ↔ B: both ways</text></g>
+</g></g></svg>

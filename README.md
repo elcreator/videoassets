@@ -25,6 +25,12 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 |---|---|---|
 | [evo-mcp](https://github.com/evolution-cms/evo-mcp) — Evolution CMS 3.5.12 with eMCP, driven from the MCP Inspector | 20 | [evo-mcp/](evo-mcp/README.md) |
 
+## aFina
+
+| Subject | Clips | Gallery |
+|---|---|---|
+| [aFina](https://github.com/elcreator/aFina): the architecture diagram (SVG) and animated walkthroughs of its main flows | 5 | [aFina/](aFina/README.md) |
+
 ## Evolution CMS demos
 
 | Subject | Clips | Gallery |
