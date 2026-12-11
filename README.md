@@ -9,6 +9,7 @@ H.264 `.mp4` and a looping animated `.webp` (autoplays in a GitHub README). Each
 
 | Plugin | Clips | Gallery |
 |---|---|---|
+| [aAnalytics](https://github.com/elcreator/aAnalytics) | 16 | [aAnalytics/](aAnalytics/README.md) |
 | [aCloudflare](https://github.com/elcreator/aCloudflare) | 11 | [aCloudflare/](aCloudflare/README.md) |
 | [aDataForSeo](https://github.com/elcreator/aDataForSeo) | 30 | [aDataForSeo/](aDataForSeo/README.md) |
 | [aEvoAST](https://github.com/elcreator/aEvoAST) | 18 | [aEvoAST/](aEvoAST/README.md) |
